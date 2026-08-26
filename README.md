@@ -1,22 +1,3 @@
----
-license: mit
-base_model: unsloth/DeepSeek-OCR
-library_name: peft
-pipeline_tag: image-text-to-text
-language:
-  - id
-datasets:
-  - cakradana-app/cakradana-kpu-filings-14k-pages
-tags:
-  - lora
-  - peft
-  - ocr
-  - document-understanding
-  - indonesian
-  - deepseek
-  - unsloth
----
-
 # 🔍 Cakradana v1 — OCR Adapter
 
 <div align="center">
