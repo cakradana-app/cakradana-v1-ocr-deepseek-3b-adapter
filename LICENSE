@@ -1,0 +1,50 @@
+Cakradana v1 OCR Adapter (cakradana-v1-ocr-deepseek-3b-adapter)
+===============================================================
+
+MIT License
+
+Copyright (c) 2026 Cakradana
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Base model
+----------
+
+These weights are a LoRA adapter. They are inert without
+`unsloth/DeepSeek-OCR`, which is distributed under the MIT License by its own
+authors and is not redistributed here.
+
+
+Use restrictions inherited from the training data
+-------------------------------------------------
+
+MIT governs these weights. It does not release you from the terms of the
+corpus they were trained on. That corpus is Indonesian campaign-finance
+filings, which name private donors, and it is published at
+
+    huggingface.co/datasets/cakradana-app/cakradana-kpu-filings-14k-pages
+
+under terms that prohibit attempting to re-identify individuals and prohibit
+use for harassment or for profiling private individuals. Those prohibitions
+apply to anything you do with this adapter, including transcribing documents
+that were never part of the corpus.
+
+This model reads documents. It does not judge people, and its output is not
+evidence of wrongdoing by anyone named in it.
